@@ -17,6 +17,7 @@
 | DS-1 | Python & Pandas EDA | Exploratory Data Analysis on Hotel Booking Demand | In Progress |
 
 
+
 ## DS-1 – Learning Checklist
 
 - [x] Selected a real-world Kaggle dataset.
@@ -27,10 +28,11 @@
 - [x] Explored categorical variables.
 - [x] Created five data visualizations.
 - [x] Performed correlation analysis.
-- [ ] Finalized key findings and interpretations.
-- [ ] Verified the complete notebook.
+- [x] Finalized key findings and interpretations.
+- [x] Verified the complete notebook.
 - [x] Uploaded the notebook to GitHub.
 - [ ] Submitted the assignment.
+
 
 ## Future Progress
 
