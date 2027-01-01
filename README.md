@@ -29,7 +29,7 @@ Additional technologies and tools will be included as the internship progresses.
 
 | Task ID | Project | Description | Status |
 |---|---|---|---|
-| DS-1 | Python & Pandas EDA | Exploratory Data Analysis on Hotel Booking Demand | In Progress |
+| DS-1 | Python & Pandas EDA | Exploratory Data Analysis on Hotel Booking Demand |Completed |
 
 ## Repository Structure
 
